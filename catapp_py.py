@@ -24,7 +24,7 @@ st.set_page_config(
 # -------------------------
 # Load Model
 # -------------------------
-model = joblib.load("/content/cat_dog_modell.pkl")
+model = joblib.load("cat_dog_modell.pkl")
 
 IMG_SIZE = 64
 
